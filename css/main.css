@@ -1,0 +1,256 @@
+:root {
+  /* --------- WHITE --------- */
+  --white:#fff;
+  /* --------- BLUE --------- */
+  --blue-1: #eff6ff;
+  --blue-1-5: #dbeafe;
+  --blue-2: #bfdbfe;
+  --blue-2-5: #93c5fd;
+  --blue-3: #60a5fa;
+  --blue-3-5: #3b82f6;
+  --blue-4: #2563eb;
+  --blue-4-5: #1d4ed8;
+  --blue-5: #1e40af;
+  --blue-5-5: #1e3a8a;
+  --blue-6: #1e3a8a;
+  --blue-6-5: #1e40af;
+  --blue-7: #1e3a8a;
+  --blue-7-5: #1d4ed8;
+  --blue-8: #1e40af;
+  --blue-8-5: #1e3a8a;
+  --blue-9: #1e3a8a;
+
+  /* --------- RED --------- */
+  --red-1: #fff5f5;
+  --red-1-5: #ffe3e3;
+  --red-2: #ffc9c9;
+  --red-2-5: #ffa8a8;
+  --red-3: #f87171;
+  --red-3-5: #ef4444;
+  --red-4: #dc2626;
+  --red-4-5: #b91c1c;
+  --red-5: #991b1b;
+  --red-5-5: #7f1d1d;
+  --red-6: #7f1d1d;
+  --red-6-5: #631717;
+  --red-7: #631717;
+  --red-7-5: #4b0f0f;
+  --red-8: #4b0f0f;
+  --red-8-5: #3a0b0b;
+  --red-9: #3a0b0b;
+
+  /* --------- GREEN --------- */
+  --green-1: #f0fdf4;
+  --green-1-5: #dcfce7;
+  --green-2: #bbf7d0;
+  --green-2-5: #86efac;
+  --green-3: #4ade80;
+  --green-3-5: #22c55e;
+  --green-4: #16a34a;
+  --green-4-5: #15803d;
+  --green-5: #166534;
+  --green-5-5: #14532d;
+  --green-6: #14532d;
+  --green-6-5: #134e2e;
+  --green-7: #134e2e;
+  --green-7-5: #0f3d23;
+  --green-8: #0f3d23;
+  --green-8-5: #0c2c19;
+  --green-9: #0c2c19;
+
+  /* --------- YELLOW --------- */
+  --yellow-1: #fffbeb;
+  --yellow-1-5: #fef3c7;
+  --yellow-2: #fde68a;
+  --yellow-2-5: #fcd34d;
+  --yellow-3: #fbbf24;
+  --yellow-3-5: #f59e0b;
+  --yellow-4: #d97706;
+  --yellow-4-5: #b45309;
+  --yellow-5: #92400e;
+  --yellow-5-5: #78350f;
+  --yellow-6: #78350f;
+  --yellow-6-5: #5c290b;
+  --yellow-7: #5c290b;
+  --yellow-7-5: #3f1d07;
+  --yellow-8: #3f1d07;
+  --yellow-8-5: #2a1203;
+  --yellow-9: #2a1203;
+
+  /* --------- PURPLE --------- */
+  --purple-1: #f5f3ff;
+  --purple-1-5: #ede9fe;
+  --purple-2: #ddd6fe;
+  --purple-2-5: #c4b5fd;
+  --purple-3: #a78bfa;
+  --purple-3-5: #8b5cf6;
+  --purple-4: #7c3aed;
+  --purple-4-5: #6d28d9;
+  --purple-5: #5b21b6;
+  --purple-5-5: #4c1d95;
+  --purple-6: #4c1d95;
+  --purple-6-5: #3b147d;
+  --purple-7: #3b147d;
+  --purple-7-5: #2d0f5d;
+  --purple-8: #2d0f5d;
+  --purple-8-5: #1f0a3d;
+  --purple-9: #1f0a3d;
+
+  /* --------- GRAY --------- */
+  --gray-1: #f9fafb;
+  --gray-1-5: #f3f4f6;
+  --gray-2: #e5e7eb;
+  --gray-2-5: #d1d5db;
+  --gray-3: #9ca3af;
+  --gray-3-5: #6b7280;
+  --gray-4: #4b5563;
+  --gray-4-5: #374151;
+  --gray-5: #1f2937;
+  --gray-5-5: #111827;
+  --gray-6: #111827;
+  --gray-6-5: #0f172a;
+  --gray-7: #0f172a;
+  --gray-7-5: #0b0f1a;
+  --gray-8: #0b0f1a;
+  --gray-8-5: #05080f;
+  --gray-9: #05080f;
+
+  /* -----spacing------ */
+  --spacing-0-5: 0.125rem; /* 2px */
+  --spacing-1: 0.25rem;    /* 4px */
+  --spacing-1-5: 0.375rem;  /* 6px */
+  --spacing-2: 0.5rem;     /* 8px */
+  --spacing-2-5: 0.625rem;  /* 10px */
+  --spacing-3: 0.75rem;    /* 12px */
+  --spacing-3-5: 0.875rem;  /* 14px */
+  --spacing-4: 1rem;       /* 16px */
+  --spacing-4-5: 1.125rem; /* 18px */
+  --spacing-5: 1.25rem;    /* 20px */
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.bg-blue-1 { background-color: var(--blue-1);}
+.bg-blue-9 { background-color: var(--blue-9);}
+.text-white {color: var(--white);}
+
+/* All sides */
+.p-0-5 { padding: var(--spacing-0-5); }
+.p-1 { padding: var(--spacing-1); }
+.p-1-5 { padding: var(--spacing-1-5); }
+.p-2 { padding: var(--spacing-2); }
+.p-2-5 { padding: var(--spacing-2-5); }
+.p-3 { padding: var(--spacing-3); }
+.p-3-5 { padding: var(--spacing-3-5); }
+.p-4 { padding: var(--spacing-4); }
+.p-4-5 { padding: var(--spacing-4-5); }
+.p-5 { padding: var(--spacing-5); }
+
+/* Horizontal (left & right) */
+.px-0-5 { padding-left: var(--spacing-0-5); padding-right: var(--spacing-0-5); }
+.px-1 { padding-left: var(--spacing-1); padding-right: var(--spacing-1); }
+.px-1-5 { padding-left: var(--spacing-1-5); padding-right: var(--spacing-1-5); }
+/* … repeat up to px-5 */
+
+/* Vertical (top & bottom) */
+.py-0-5 { padding-top: var(--spacing-0-5); padding-bottom: var(--spacing-0-5); }
+.py-1 { padding-top: var(--spacing-1); padding-bottom: var(--spacing-1); }
+/* … repeat up to py-5 */
+
+/* Individual sides */
+.pt-1 { padding-top: var(--spacing-1); }
+.pb-2-5 { padding-bottom: var(--spacing-2-5); }
+.pl-3-5 { padding-left: var(--spacing-3-5); }
+.pr-4 { padding-right: var(--spacing-4); }
+
+/* All sides */
+.m-0-5 { margin: var(--spacing-0-5); }
+.m-1   { margin: var(--spacing-1); }
+.m-1-5 { margin: var(--spacing-1-5); }
+.m-2   { margin: var(--spacing-2); }
+.m-2-5 { margin: var(--spacing-2-5); }
+.m-3   { margin: var(--spacing-3); }
+.m-3-5 { margin: var(--spacing-3-5); }
+.m-4   { margin: var(--spacing-4); }
+.m-4-5 { margin: var(--spacing-4-5); }
+.m-5   { margin: var(--spacing-5); }
+
+/* Horizontal (left & right) */
+.mx-0-5 { margin-left: var(--spacing-0-5); margin-right: var(--spacing-0-5); }
+.mx-1   { margin-left: var(--spacing-1);   margin-right: var(--spacing-1); }
+.mx-1-5 { margin-left: var(--spacing-1-5); margin-right: var(--spacing-1-5); }
+.mx-2   { margin-left: var(--spacing-2);   margin-right: var(--spacing-2); }
+.mx-2-5 { margin-left: var(--spacing-2-5); margin-right: var(--spacing-2-5); }
+.mx-3   { margin-left: var(--spacing-3);   margin-right: var(--spacing-3); }
+.mx-3-5 { margin-left: var(--spacing-3-5); margin-right: var(--spacing-3-5); }
+.mx-4   { margin-left: var(--spacing-4);   margin-right: var(--spacing-4); }
+.mx-4-5 { margin-left: var(--spacing-4-5); margin-right: var(--spacing-4-5); }
+.mx-5   { margin-left: var(--spacing-5);   margin-right: var(--spacing-5); }
+
+/* Vertical (top & bottom) */
+.my-0-5 { margin-top: var(--spacing-0-5); margin-bottom: var(--spacing-0-5); }
+.my-1   { margin-top: var(--spacing-1);   margin-bottom: var(--spacing-1); }
+.my-1-5 { margin-top: var(--spacing-1-5); margin-bottom: var(--spacing-1-5); }
+.my-2   { margin-top: var(--spacing-2);   margin-bottom: var(--spacing-2); }
+.my-2-5 { margin-top: var(--spacing-2-5); margin-bottom: var(--spacing-2-5); }
+.my-3   { margin-top: var(--spacing-3);   margin-bottom: var(--spacing-3); }
+.my-3-5 { margin-top: var(--spacing-3-5); margin-bottom: var(--spacing-3-5); }
+.my-4   { margin-top: var(--spacing-4);   margin-bottom: var(--spacing-4); }
+.my-4-5 { margin-top: var(--spacing-4-5); margin-bottom: var(--spacing-4-5); }
+.my-5   { margin-top: var(--spacing-5);   margin-bottom: var(--spacing-5); }
+
+/* Individual sides */
+.mt-0-5 { margin-top: var(--spacing-0-5); }
+.mt-1   { margin-top: var(--spacing-1); }
+.mt-1-5 { margin-top: var(--spacing-1-5); }
+.mt-2   { margin-top: var(--spacing-2); }
+.mt-2-5 { margin-top: var(--spacing-2-5); }
+.mt-3   { margin-top: var(--spacing-3); }
+.mt-3-5 { margin-top: var(--spacing-3-5); }
+.mt-4   { margin-top: var(--spacing-4); }
+.mt-4-5 { margin-top: var(--spacing-4-5); }
+.mt-5   { margin-top: var(--spacing-5); }
+
+.mb-0-5 { margin-bottom: var(--spacing-0-5); }
+.mb-1   { margin-bottom: var(--spacing-1); }
+.mb-1-5 { margin-bottom: var(--spacing-1-5); }
+.mb-2   { margin-bottom: var(--spacing-2); }
+.mb-2-5 { margin-bottom: var(--spacing-2-5); }
+.mb-3   { margin-bottom: var(--spacing-3); }
+.mb-3-5 { margin-bottom: var(--spacing-3-5); }
+.mb-4   { margin-bottom: var(--spacing-4); }
+.mb-4-5 { margin-bottom: var(--spacing-4-5); }
+.mb-5   { margin-bottom: var(--spacing-5); }
+
+.ml-0-5 { margin-left: var(--spacing-0-5); }
+.ml-1   { margin-left: var(--spacing-1); }
+.ml-1-5 { margin-left: var(--spacing-1-5); }
+.ml-2   { margin-left: var(--spacing-2); }
+.ml-2-5 { margin-left: var(--spacing-2-5); }
+.ml-3   { margin-left: var(--spacing-3); }
+.ml-3-5 { margin-left: var(--spacing-3-5); }
+.ml-4   { margin-left: var(--spacing-4); }
+.ml-4-5 { margin-left: var(--spacing-4-5); }
+.ml-5   { margin-left: var(--spacing-5); }
+
+.mr-0-5 { margin-right: var(--spacing-0-5); }
+.mr-1   { margin-right: var(--spacing-1); }
+.mr-1-5 { margin-right: var(--spacing-1-5); }
+.mr-2   { margin-right: var(--spacing-2); }
+.mr-2-5 { margin-right: var(--spacing-2-5); }
+.mr-3   { margin-right: var(--spacing-3); }
+.mr-3-5 { margin-right: var(--spacing-3-5); }
+.mr-4   { margin-right: var(--spacing-4); }
+.mr-4-5 { margin-right: var(--spacing-4-5); }
+.mr-5   { margin-right: var(--spacing-5); }
+
+/* Display */
+.flex { display: flex ; }
+.block { display: block; }
+.grid { display: grid; }
+.inline { display: inline; }
+.inline-block { display: inline-block; }
+.inline-flex { display: inline-flex;}
